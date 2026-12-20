@@ -71,5 +71,5 @@ A primeira célula de código do notebook registra as versões usadas na execuç
 3. Ambiente e carregamento
 4. Análise exploratória (qualidade, estatísticas descritivas e 7 figuras, incluindo a comparação com o Cenp-Meios 2025)
 5. Pré-processamento e decisões (D1 a D4)
-6. Respostas e conclusão (com referências e declaração de uso de IA)
+6. Respostas e conclusão
 7. Checklist de entrega
